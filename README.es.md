@@ -13,18 +13,22 @@ No elija un camino para todo el sistema. Compre lo que es igual en toda la indus
 
 ## Descarga
 
-| Idioma | Archivo | Páginas | Tamaño | SHA-256 |
-|---|---|---|---|---|
-| Español | [build-buy-combine-ed1.0-es.pdf](pdf/build-buy-combine-ed1.0-es.pdf) | 62 | 3,1 MB | `067517cbf0f74603087bef06a719e424f27c159ca3f417340b8c1f1c2ecbfe17` |
-| Inglés | [build-buy-combine-ed1.0-en.pdf](pdf/build-buy-combine-ed1.0-en.pdf) | 62 | 3,1 MB | `08b0bc7512e90d9820c7e80737fbef46c36e5b304c6af166d28f4fa376219293` |
+| Idioma | Archivo | Páginas | Tamaño |
+|---|---|---|---|
+| Español | [build-buy-combine-ed1.0-es.pdf](pdf/build-buy-combine-ed1.0-es.pdf) | 62 | 3,1 MB |
+| Inglés | [build-buy-combine-ed1.0-en.pdf](pdf/build-buy-combine-ed1.0-en.pdf) | 62 | 3,1 MB |
 
-<p align="center"><a href="pdf/build-buy-combine-ed1.0-es.pdf"><img src="assets/manual-cover-es.jpg" alt="Portada del manual Construir, comprar o combinar" width="260"></a>&nbsp;&nbsp;<a href="pdf/build-buy-combine-ed1.0-en.pdf"><img src="assets/manual-cover-en.jpg" alt="Portada del manual Build, buy or combine" width="260"></a></p>
-<p align="center"><sub>Portadas del manual, ediciones en español y en inglés. Imágenes generadas con IA.</sub></p>
+Son los mismos archivos, byte por byte, que sirve [la página del manual en szemat.pro](https://szemat.pro/es/resources/build-buy-combine/). Para comprobar una copia después de clonar:
 
-Son los mismos archivos, byte por byte, que sirve [la página del manual en szemat.pro](https://szemat.pro/es/resources/build-buy-combine/). Para comprobar una copia:
+```console
+$ sha256sum -c SHA256SUMS
+```
 
-```bash
-sha256sum -c SHA256SUMS
+Los valores SHA-256 esperados:
+
+```text
+067517cbf0f74603087bef06a719e424f27c159ca3f417340b8c1f1c2ecbfe17  pdf/build-buy-combine-ed1.0-es.pdf
+08b0bc7512e90d9820c7e80737fbef46c36e5b304c6af166d28f4fa376219293  pdf/build-buy-combine-ed1.0-en.pdf
 ```
 
 ## La versión corta
