@@ -62,14 +62,6 @@ The difference between the first two modes is whether anyone can explain the cod
 
 Used the other way around, the test works as an alarm. If nobody can explain a change before production, it is vibe coding, even when an engineering team does it.
 
-### What the evidence says so far
-
-The evidence is still partial. The most consistent finding is that speed arrives early and quality depends on the discipline that already existed.
-
-- **DORA 2025.** According to Google's announcement of the report, "AI doesn't fix a team; it amplifies what's already there" [10]. With nearly 5,000 professionals surveyed (4,867 responses), 90% of respondents already use AI at work; adoption is associated with higher delivery throughput and is still associated with lower stability [10] [11]. It is a survey, so it shows associations.
-- **He et al. (MSR 2026).** Across 806 open source projects that adopted Cursor, velocity rose only during the first two months [12]. Static analysis warnings (+30%) and code complexity (+42% according to the study's main table), by contrast, rose persistently [12].
-- **Becker et al. (METR, 2025).** In a randomized trial with 16 experienced open source developers and 246 tasks, allowing AI made tasks take 19% longer, although the developers afterwards estimated they had been 20% faster [13]. In February 2026, METR reported that its follow-up gave no reliable signal, because of selection bias [13].
-
 ### The chain test
 
 An agentic software factory is a way of building in which AI agents write the code against specifications written by people, with automated evaluations and a person who decides the risky changes. It moves human oversight from each line of code to the system that produces the code, as Simon Willison describes it [7]. The industry is starting to call it that, the name used in a BCG Platinion article [8] and in an article by Gergely Orosz [9].
@@ -81,6 +73,14 @@ An agentic software factory holds up if, for every change, anyone on the team ca
 3. Which evaluation validated it.
 
 Perhaps no one has read every line, but the chain still has to be complete. If it breaks at any of its three points, the result behaves like vibe coding at higher volume. The test is necessary, not sufficient: it shows who answered for the change, not that the specification was right or the evaluation demanding. It is the manual's own formulation, adapted from Willison's test [2] and his question about how to prove that software works [7].
+
+### What the evidence says so far
+
+The evidence is still partial. The most consistent finding is that speed arrives early and quality depends on the discipline that already existed.
+
+- **DORA 2025.** According to Google's announcement of the report, "AI doesn't fix a team; it amplifies what's already there" [10]. With nearly 5,000 professionals surveyed (4,867 responses), 90% of respondents already use AI at work; adoption is associated with higher delivery throughput and is still associated with lower stability [10] [11]. It is a survey, so it shows associations.
+- **He et al. (MSR 2026).** Across 806 open source projects that adopted Cursor, velocity rose only during the first two months [12]. Static analysis warnings (+30%) and code complexity (+42% according to the study's main table), by contrast, rose persistently [12].
+- **Becker et al. (METR, 2025).** In a randomized trial with 16 experienced open source developers and 246 tasks, allowing AI made tasks take 19% longer, although the developers afterwards estimated they had been 20% faster [13]. In February 2026, METR reported that its follow-up gave no reliable signal, because of selection bias [13].
 
 ### What protects you either way
 

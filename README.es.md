@@ -62,14 +62,6 @@ La diferencia entre los dos primeros modos es si alguien puede explicar el códi
 
 Usada al revés, la prueba sirve de alarma. Si nadie puede explicar un cambio antes de producción, es vibe coding, aunque lo haga un equipo de ingeniería.
 
-### Qué dice la evidencia hasta ahora
-
-La evidencia todavía es parcial. Lo más consistente es que la velocidad llega pronto y la calidad depende de la disciplina que ya existía.
-
-- **DORA 2025.** Según el anuncio del informe de Google, la IA no corrige por sí sola a un equipo: amplifica lo que ya existe en él [10]. Con cerca de 5.000 profesionales encuestados (4.867 respuestas), el 90 % de quienes respondieron ya usa IA en su trabajo; la adopción se asocia con más ritmo de entrega y sigue asociada con menos estabilidad [10] [11]. Es una encuesta, así que muestra asociaciones.
-- **He y otros (MSR 2026).** En 806 proyectos open source que adoptaron Cursor, la velocidad subió solo los dos primeros meses [12]. Las advertencias de análisis estático (+30 %) y la complejidad del código (+42 % según la tabla principal del estudio), en cambio, subieron de forma persistente [12].
-- **Becker y otros (METR, 2025).** En un ensayo aleatorizado con 16 desarrolladores open source experimentados y 246 tareas, permitir el uso de IA alargó las tareas un 19 %, aunque ellos estimaron después haber sido un 20 % más rápidos [13]. En febrero de 2026, METR informó que la repetición del estudio no dio una señal confiable, por sesgo de selección [13].
-
 ### La prueba de la cadena
 
 Una fábrica de software agéntica es una forma de construir en la que agentes de IA escriben el código contra especificaciones escritas por personas, con evaluaciones automáticas y una persona que decide los cambios riesgosos. Traslada la supervisión humana desde cada línea de código hacia el sistema que produce el código, como lo describe Simon Willison [7]. En la industria empieza a llamarse así, con ese nombre en un artículo de BCG Platinion [8] y en un artículo de Gergely Orosz [9].
@@ -81,6 +73,14 @@ Una fábrica de software agéntica se sostiene si, para cada cambio, cualquiera 
 3. Qué evaluación lo validó.
 
 Puede que nadie haya leído cada línea; aun así, la cadena tiene que estar completa. Si se corta en cualquiera de sus tres puntos, el resultado se comporta como vibe coding con más volumen. La prueba es necesaria, no suficiente: dice quién respondió por el cambio, no que la especificación fuera correcta ni la evaluación exigente. Es una formulación propia del manual, adaptada de la prueba de Willison [2] y de su pregunta sobre cómo probar que el software funciona [7].
+
+### Qué dice la evidencia hasta ahora
+
+La evidencia todavía es parcial. Lo más consistente es que la velocidad llega pronto y la calidad depende de la disciplina que ya existía.
+
+- **DORA 2025.** Según el anuncio del informe de Google, la IA no corrige por sí sola a un equipo: amplifica lo que ya existe en él [10]. Con cerca de 5.000 profesionales encuestados (4.867 respuestas), el 90 % de quienes respondieron ya usa IA en su trabajo; la adopción se asocia con más ritmo de entrega y sigue asociada con menos estabilidad [10] [11]. Es una encuesta, así que muestra asociaciones.
+- **He y otros (MSR 2026).** En 806 proyectos open source que adoptaron Cursor, la velocidad subió solo los dos primeros meses [12]. Las advertencias de análisis estático (+30 %) y la complejidad del código (+42 % según la tabla principal del estudio), en cambio, subieron de forma persistente [12].
+- **Becker y otros (METR, 2025).** En un ensayo aleatorizado con 16 desarrolladores open source experimentados y 246 tareas, permitir el uso de IA alargó las tareas un 19 %, aunque ellos estimaron después haber sido un 20 % más rápidos [13]. En febrero de 2026, METR informó que la repetición del estudio no dio una señal confiable, por sesgo de selección [13].
 
 ### Qué protege en cualquier camino
 
