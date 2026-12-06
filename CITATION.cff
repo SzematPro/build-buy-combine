@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you cite this manual, please use the reference below."
+title: "Build, buy or combine: a decision map"
+type: dataset
+authors:
+  - family-names: Szemat
+    given-names: Waldemar
+version: "1.0"
+date-released: "2026-12-07"
+url: "https://szemat.pro/en/resources/build-buy-combine/"
+repository-code: "https://github.com/SzematPro/build-buy-combine"
+license-url: "https://szemat.pro/en/resources/build-buy-combine/#license"
+keywords:
+  - build vs buy
+  - software decision
+  - AI governance
+  - agentic software factory
+  - vibe coding
+  - executive committee
+preferred-citation:
+  type: manual
+  title: "Build, buy or combine: a decision map"
+  authors:
+    - family-names: Szemat
+      given-names: Waldemar
+  edition: "1.0"
+  year: 2026
+  month: 12
+  languages:
+    - en
+    - es
+  url: "https://szemat.pro/en/resources/build-buy-combine/"
